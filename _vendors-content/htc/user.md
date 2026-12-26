@@ -1,4 +1,5 @@
----
+---Settings
+
 manufacturer:
     - htc
 
